@@ -1,0 +1,13 @@
+Comando uname -a:
+Muestra información detallada del sistema operativo,
+incluyendo el nombre del kernel, la versión, la fecha
+de compilación y la arquitectura del procesador.
+Es útil para saber exactamente qué versión del sistema
+está corriendo en un servidor.
+
+Comando whoami:
+Muestra el nombre del usuario que está ejecutando
+los comandos en ese momento.
+Es útil para verificar con qué permisos se está
+trabajando en el servidor, especialmente para saber
+si se está como administrador o como usuario normal.
